@@ -1,0 +1,13 @@
+[project]
+name = "tiktactoe"
+version = "0.1.0"
+description = "Quantum Tic-Tac-Toe with DQN self-play"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "torch",
+]
+
+[project.optional-dependencies]
+wandb = ["wandb"]

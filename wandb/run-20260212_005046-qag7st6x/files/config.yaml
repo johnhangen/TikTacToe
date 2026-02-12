@@ -1,0 +1,84 @@
+_wandb:
+    value:
+        cli_version: 0.24.2
+        e:
+            cywi6lpjmxzdne2b2gvdv63a5iotu6vz:
+                args:
+                    - train
+                    - --wandb
+                    - --num-episodes
+                    - "100000"
+                codePath: main.py
+                codePathLocal: main.py
+                cpu_count: 8
+                cpu_count_logical: 16
+                cudaVersion: "12.8"
+                disk:
+                    /:
+                        total: "509722226688"
+                        used: "495118450688"
+                email: jthangen@gmail.com
+                executable: C:\Users\jthan\OneDrive\Desktop\2026\TikTacToe\.venv\Scripts\python.exe
+                gpu: NVIDIA GeForce RTX 3050 Ti Laptop GPU
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ampere
+                      cudaCores: 2560
+                      memoryTotal: "4294967296"
+                      name: NVIDIA GeForce RTX 3050 Ti Laptop GPU
+                      uuid: GPU-bf1ace95-6386-b53b-057a-4abdb7057451
+                host: LAPTOP-6A0I03G4
+                memory:
+                    total: "16885276672"
+                os: Windows-11-10.0.26100-SP0
+                program: C:\Users\jthan\OneDrive\Desktop\2026\TikTacToe\main.py
+                python: CPython 3.14.0
+                root: C:\Users\jthan\OneDrive\Desktop\2026\TikTacToe
+                startedAt: "2026-02-12T05:50:46.851654Z"
+                writerId: cywi6lpjmxzdne2b2gvdv63a5iotu6vz
+        m: []
+        python_version: 3.14.0
+        t:
+            "1":
+                - 1
+            "2":
+                - 1
+            "3":
+                - 2
+                - 3
+                - 16
+                - 61
+            "4": 3.14.0
+            "5": 0.24.2
+            "8":
+                - 3
+            "12": 0.24.2
+            "13": windows-amd64
+batch_size:
+    value: 64
+buffer_size:
+    value: 100000
+epsilon_decay:
+    value: 0.9995
+epsilon_end:
+    value: 0.01
+epsilon_start:
+    value: 1
+eval_episodes:
+    value: 100
+eval_interval:
+    value: 1000
+gamma:
+    value: 0.99
+hidden_size:
+    value: 128
+lr:
+    value: 0.001
+num_episodes:
+    value: 100000
+num_hidden_layers:
+    value: 3
+obs_dim:
+    value: 46
+target_sync_steps:
+    value: 1000
