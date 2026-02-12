@@ -1,9 +1,0 @@
-2026-02-12 08:49:46,483 INFO    MainThread:40132 [wandb_setup.py:_flush():81] Current SDK version is 0.24.2
-2026-02-12 08:49:46,485 INFO    MainThread:40132 [wandb_setup.py:_flush():81] Configure stats pid to 40132
-2026-02-12 08:49:46,485 INFO    MainThread:40132 [wandb_setup.py:_flush():81] Loading settings from environment variables
-2026-02-12 08:49:46,485 INFO    MainThread:40132 [wandb_init.py:setup_run_log_directory():717] Logging user logs to C:\Users\jthan\OneDrive\Desktop\2026\TikTacToe\wandb\run-20260212_084946-jecqb0yx\logs\debug.log
-2026-02-12 08:49:46,486 INFO    MainThread:40132 [wandb_init.py:setup_run_log_directory():718] Logging internal logs to C:\Users\jthan\OneDrive\Desktop\2026\TikTacToe\wandb\run-20260212_084946-jecqb0yx\logs\debug-internal.log
-2026-02-12 08:49:46,486 INFO    MainThread:40132 [wandb_init.py:init():844] calling init triggers
-2026-02-12 08:49:46,486 INFO    MainThread:40132 [wandb_init.py:init():849] wandb.init called with sweep_config: {}
-config: {'obs_dim': 46, 'hidden_size': 128, 'num_hidden_layers': 3, 'lr': 0.001, 'gamma': 0.99, 'epsilon_start': 1.0, 'epsilon_end': 0.01, 'epsilon_decay': 0.9995, 'buffer_size': 100000, 'batch_size': 64, 'target_sync_steps': 1000, 'num_episodes': 100000, 'eval_interval': 1000, 'eval_episodes': 100, 'resumed_from': 'policy_net.pt', '_wandb': {}}
-2026-02-12 08:49:46,486 INFO    MainThread:40132 [wandb_init.py:init():892] starting backend
