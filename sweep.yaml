@@ -1,0 +1,40 @@
+program: sweep_agent.py
+method: bayes
+metric:
+  name: eval/win_rate
+  goal: maximize
+parameters:
+  lr:
+    distribution: log_uniform_values
+    min: 1e-4
+    max: 1e-2
+  gamma:
+    distribution: uniform
+    min: 0.9
+    max: 0.999
+  hidden_size:
+    values: [32, 64, 128]
+  num_hidden_layers:
+    values: [1, 2, 3]
+  batch_size:
+    values: [32, 64, 128]
+  tau:
+    distribution: log_uniform_values
+    min: 0.001
+    max: 0.05
+  epsilon_decay:
+    distribution: uniform
+    min: 0.999
+    max: 0.99999
+  per_alpha:
+    distribution: uniform
+    min: 0.0
+    max: 1.0
+  per_beta_start:
+    distribution: uniform
+    min: 0.2
+    max: 0.6
+  num_episodes:
+    value: 50000
+  num_envs:
+    value: 32

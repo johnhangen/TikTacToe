@@ -15,6 +15,7 @@ def main():
     train_p.add_argument("--batch-size", type=int, default=64)
     train_p.add_argument("--wandb", action="store_true", help="Enable wandb logging")
     train_p.add_argument("--resume", type=str, default=None, help="Path to .pt file to resume from")
+    train_p.add_argument("--num-envs", type=int, default=32, help="Number of parallel envs for training")
 
     eval_p = sub.add_parser("evaluate")
     eval_p.add_argument("--model", type=str, default="policy_net.pt")
@@ -27,6 +28,7 @@ def main():
             num_episodes=args.num_episodes,
             lr=args.lr,
             batch_size=args.batch_size,
+            num_envs=args.num_envs,
         )
         train(cfg, use_wandb=args.wandb, resume_from=args.resume)
     elif args.command == "evaluate":
